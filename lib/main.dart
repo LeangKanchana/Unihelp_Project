@@ -14,7 +14,8 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
-      initialRoute: AppRoutes.splashScreen,
+      localizationsDelegates: [DefaultMaterialLocalizations.delegate],
+      initialRoute: AppRoutes.pwdReseted,
       getPages: AppPages.getPages,
     );
   }
